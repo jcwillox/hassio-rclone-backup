@@ -1,5 +1,5 @@
 ARG BUILD_FROM
-FROM golang:1.26-alpine AS build
+FROM golang:1.27-alpine AS build
 
 ARG BUILD_ARCH
 ARG BUILD_FROM
@@ -38,7 +38,7 @@ ARG BUILD_VERSION
 
 ENV LANG=C.UTF-8
 # renovate: datasource=github-releases depName=rclone packageName=rclone/rclone
-ENV RCLONE_INSTALLED_VERSION=1.74.3
+ENV RCLONE_INSTALLED_VERSION=1.76.1
 # renovate: datasource=github-releases depName=rclone-webui packageName=rclone/rclone-webui-react
 ENV RCLONE_WEBUI_INSTALLED_VERSION=2.0.5
 
